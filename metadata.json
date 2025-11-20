@@ -1,0 +1,5 @@
+{
+  "name": "Elemental 2048",
+  "description": "A beautiful, pattern-based reimagining of the classic 2048 game. Merge elemental tiles to discover the universe.",
+  "requestFramePermissions": []
+}
